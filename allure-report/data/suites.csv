@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","11491","@Web Browser Context PlayWright test","Microsoft Edge","2026-04-27","passed","2026-04-27","","UIBasictest.spec.js","",""
+"","4558","@Web UI Cotrols","Microsoft Edge","2026-04-27","passed","2026-04-27","","UIBasictest.spec.js","",""
+"","13829","@Web Client app Login ZARA COAT 3","Microsoft Edge","2026-04-27","passed","2026-04-27","","ClientAppPo.spec.js","",""
+"","10551","@Web Client app Login iphone 13 pro","Microsoft Edge","2026-04-27","passed","2026-04-27","","ClientAppPo.spec.js","",""
