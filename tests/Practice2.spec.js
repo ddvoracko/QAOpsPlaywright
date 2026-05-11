@@ -1,5 +1,5 @@
 import {test,request, expect} from '@playwright/test';
-import {ApiPractice2} from '../utils/APiUtils';
+import {ApiPractice2} from '../utils/ApiPractice2.js';
 
 const BASE_URL = 'https://eventhub.rahulshettyacademy.com';
 const userName = 'denisdvoracko@gmail.com';
