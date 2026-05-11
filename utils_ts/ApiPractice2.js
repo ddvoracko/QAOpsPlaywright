@@ -1,4 +1,4 @@
-class ApiPractice2 {
+export class ApiPractice2 {
     constructor(apiContext, loginGmail, loginYahoo) {
         this.apiContext = apiContext;
         this.loginGmail = loginGmail;
@@ -29,4 +29,3 @@ class ApiPractice2 {
 
 }
 
-module.exports = {ApiPractice2};
