@@ -2,7 +2,7 @@ import {test,expect} from '@playwright/test';
 import {POManager} from '../pageobject/POManager';
 import {costumtest} from '../utils/test-base';
 //Json=>sting=>js object
-const dataSet = JSON.parse(JSON.stringify(require('../utils/placeorderTestData.json')));
+import dataSet from  '../utils/placeorderTestData.json'assert {type: 'json'}; 
 
 for(const data of dataSet) {
 test(`@Web Client app Login ${data.productName}`, async ({page}) => {
