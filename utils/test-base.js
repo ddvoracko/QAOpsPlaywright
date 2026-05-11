@@ -1,6 +1,6 @@
 import base from '@playwright/test';
 
-exports.costumtest = base.test.extend({
+export const costumtest = base.test.extend({
     testDataForOrder : {
         username : "denisdvoracko@gmail.com",
         password : "Nikolina1607",
