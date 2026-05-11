@@ -1,4 +1,4 @@
-const {test,expect} = require('@playwright/test');
+import {test,expect} from '@playwright/test';
 
 test('Calender validation', async({page}) => {
     const month = "6"

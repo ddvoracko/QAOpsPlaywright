@@ -1,4 +1,4 @@
-const {test, expect} = require('@playwright/test');
+import {test, expect} from '@playwright/test';
 
 test('start of testing', async({page}) => {
     const BASE_URL = 'https://eventhub.rahulshettyacademy.com';

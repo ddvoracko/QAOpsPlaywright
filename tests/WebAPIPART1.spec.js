@@ -1,5 +1,5 @@
-const {test,expect, request} = require('@playwright/test');
-const {APiUtils} = require('../utils/APiUtils');
+import {test,expect, request} from '@playwright/test';
+import {APiUtils} from '../utils/APiUtils';
 const orederPayLoad = {orders: [{country: "India", productOrderedId: "6960eac0c941646b7a8b3e68"}]};
 const loginPayLoad = {userEmail: "denisdvoracko@gmail.com", userPassword: "Nikolina1607"};
 

@@ -1,6 +1,6 @@
-const { test, expect } = require("@playwright/test");
-const { request } = require("node:http");
-const { text } = require("node:stream/consumers");
+import { test, expect } from "@playwright/test";
+import { request } from "node:http";
+import { text } from "node:stream/consumers";
 
 const BASE_URL = "https://eventhub.rahulshettyacademy.com";
 const API_URL = 'https://api.eventhub.rahulshettyacademy.com/api';

@@ -1,5 +1,5 @@
 import {test,expect} from '@playwright/test';
-import console from 'node:console';
+
 
 test('Single ticket booking is eligible for refund', async({page}) => {
     const BASE_URL = 'https://eventhub.rahulshettyacademy.com';

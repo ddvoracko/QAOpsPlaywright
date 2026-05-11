@@ -1,7 +1,7 @@
 //login UI -> .json
 //test browser-> .json, cart-, orederdetails, orderhistory
 
-const {test,expect} = require('@playwright/test');
+import {test,expect} from '@playwright/test';
 let webContext;
 
 test.beforeAll(async({browser}) => {

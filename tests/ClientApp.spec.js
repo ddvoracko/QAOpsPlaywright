@@ -1,5 +1,5 @@
-const {test,expect} = require('@playwright/test');
-const { userInfo } = require('node:os');
+import {test,expect} from '@playwright/test';
+
 
 test('Login page test', async ({page}) => {
     await page.goto('https://rahulshettyacademy.com/client/#/auth/login');

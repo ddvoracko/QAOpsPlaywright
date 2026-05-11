@@ -1,4 +1,4 @@
-const base = require('@playwright/test');
+import base from '@playwright/test';
 
 exports.costumtest = base.test.extend({
     testDataForOrder : {
